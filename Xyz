@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>X Y Z – Ankieta zespołu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>X Y Z</h1>
+
+<section>
+    <h2>Czy będziesz na próbie?</h2>
+    <p>Czwartek, godz. 16:15</p>
+
+    <label>
+        <input type="checkbox" id="obecnosc">
+        Będę na próbie
+    </label>
+</section>
+
+<section>
+    <h2>Jaką partię grasz?</h2>
+
+    <label><input type="checkbox" class="partia" value="Saksofon"> Saksofon</label><br>
+    <label><input type="checkbox" class="partia" value="Gitara elektryczna"> Gitara elektryczna</label><br>
+    <label><input type="checkbox" class="partia" value="Gitara akordowa"> Gitara akordowa</label><br>
+    <label><input type="checkbox" class="partia" value="Bas"> Bas</label><br>
+    <label><input type="checkbox" class="partia" value="Wokal"> Wokal</label><br>
+    <label><input type="checkbox" class="partia" value="Perkusja"> Perkusja</label>
+</section>
+
+<button onclick="zapisz()">Zapisz odpowiedzi</button>
+
+<p id="status"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
